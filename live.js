@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Polden-2026-K7bd");
+  window.location.replace("https://smotrim-filmix.xyz/Rozgdenie-2026-G7nd");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
